@@ -1,6 +1,27 @@
-# 4.2-GP-CRUD-Application
-<img width="959" height="230" alt="4 2 GP Screenshot" src="https://github.com/user-attachments/assets/e5d555c5-9282-4f29-93fe-b549079fba01" />
-<img width="952" height="194" alt="4 2 GP Screenshot 2" src="https://github.com/user-attachments/assets/10ddbd92-7be2-4cd0-beb2-bd2200666efc" />
-<img width="385" height="239" alt="4 2 GP Screenshot 3" src="https://github.com/user-attachments/assets/a380a354-72b7-4ebc-bde3-9bbb37a8c29d" />
-<img width="597" height="206" alt="4 2 GP Screenshot 4" src="https://github.com/user-attachments/assets/94c142cc-8938-4b1e-a995-4526f3eb30a7" />
-<img width="952" height="234" alt="image" src="https://github.com/user-attachments/assets/d3d12005-fdb0-4f52-b02b-a3d40d32e913" />
+# MeanCrudBooklist
+
+This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 15.2.4.
+
+## Development server
+
+Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+
+## Code scaffolding
+
+Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+
+## Build
+
+Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+
+## Running unit tests
+
+Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+
+## Running end-to-end tests
+
+Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+
+## Further help
+
+To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
